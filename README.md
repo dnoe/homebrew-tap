@@ -18,6 +18,7 @@ brew tap dnoe/tap
 | [ledeslint](https://github.com/dnoe/ledeslint) | `brew install dnoe/tap/ledeslint` | `mcp` | https://ledeshook.dev |
 | [ocpplint](https://github.com/dnoe/ocpplint) | `brew install dnoe/tap/ocpplint` | `mcp` | https://ocpphook.dev |
 | [r88lint](https://github.com/dnoe/r88lint) | `brew install dnoe/tap/r88lint` | — | https://record88.dev |
+| [sievelint](https://github.com/dnoe/sievelint) | `brew install dnoe/tap/sievelint` | `mcp` | https://sievehook.dev |
 | [spoolctl](https://github.com/dnoe/spoolctl) | `brew install dnoe/tap/spoolctl` | `mcp` | https://spoolhook.dev |
 | [x12lint](https://github.com/dnoe/x12lint) | `brew install dnoe/tap/x12lint` | `mcp` | https://x12hook.dev |
 | [xerlint](https://github.com/dnoe/xerlint) | `brew install dnoe/tap/xerlint` | `mcp` | https://xerhook.dev |
