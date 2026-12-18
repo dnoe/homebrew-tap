@@ -15,7 +15,9 @@ brew tap dnoe/tap
 | [cxmllint](https://github.com/dnoe/cxmllint) | `brew install dnoe/tap/cxmllint` | `mcp` | https://cxmlhook.dev |
 | [edifactlint](https://github.com/dnoe/edifactlint) | `brew install dnoe/tap/edifactlint` | `mcp` | https://edifacthook.dev |
 | [gpslint](https://github.com/dnoe/gpslint) | `brew install dnoe/tap/gpslint` | `mcp` | https://gpshook.dev |
+| [joinlint](https://github.com/dnoe/joinlint) | `brew install dnoe/tap/joinlint` | `mcp` | https://joinhook.dev |
 | [ledeslint](https://github.com/dnoe/ledeslint) | `brew install dnoe/tap/ledeslint` | `mcp` | https://ledeshook.dev |
+| [maplint](https://github.com/dnoe/maplint) | `brew install dnoe/tap/maplint` | `mcp` | https://maphook.dev |
 | [ocpplint](https://github.com/dnoe/ocpplint) | `brew install dnoe/tap/ocpplint` | `mcp` | https://ocpphook.dev |
 | [r88lint](https://github.com/dnoe/r88lint) | `brew install dnoe/tap/r88lint` | — | https://record88.dev |
 | [sievelint](https://github.com/dnoe/sievelint) | `brew install dnoe/tap/sievelint` | `mcp` | https://sievehook.dev |
