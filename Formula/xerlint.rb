@@ -1,28 +1,28 @@
 class Xerlint < Formula
   desc "Primavera P6 .xer & MSPDI .xml validator, DCMA 14-point auditor, redactor & MCP server"
   homepage "https://xerhook.dev"
-  version "0.1.0"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/xerlint/releases/download/v0.1.0/xerlint_0.1.0_darwin_arm64.tar.gz"
-      sha256 "819fa10a1da59ed039c6a2b056892e60761b4d44fa813dbf04f75d3db65b0732"
+      url "https://github.com/dnoe/xerlint/releases/download/v0.1.5/xerlint_0.1.5_darwin_arm64.tar.gz"
+      sha256 "62a84fd85608fcc3ebe91b95584c92c57341fdd3d65d8ea767c63c846b53275d"
     end
     on_intel do
-      url "https://github.com/dnoe/xerlint/releases/download/v0.1.0/xerlint_0.1.0_darwin_amd64.tar.gz"
-      sha256 "486a9ec94b05aa1eea9c81c030adb14e6b99eddbf6da2c6e5737dfe16ea35b3d"
+      url "https://github.com/dnoe/xerlint/releases/download/v0.1.5/xerlint_0.1.5_darwin_amd64.tar.gz"
+      sha256 "a22df2a073664c1ab812f742fdccea50764a613b457da6d4a33608edfab2b5b3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/xerlint/releases/download/v0.1.0/xerlint_0.1.0_linux_arm64.tar.gz"
-      sha256 "021f803f519629513b064897bbcdfd5f29ade03ed4aad30f35adf50ad43b5275"
+      url "https://github.com/dnoe/xerlint/releases/download/v0.1.5/xerlint_0.1.5_linux_arm64.tar.gz"
+      sha256 "781d27e2dba7cafd8e8fdfdde7c52da1253595b7275abfdf1d83435b61b663cb"
     end
     on_intel do
-      url "https://github.com/dnoe/xerlint/releases/download/v0.1.0/xerlint_0.1.0_linux_amd64.tar.gz"
-      sha256 "a144d4cd299929cea4e98cbd1f74eaff2cd8b2b99ea1e283f74a26bd5e7bfd65"
+      url "https://github.com/dnoe/xerlint/releases/download/v0.1.5/xerlint_0.1.5_linux_amd64.tar.gz"
+      sha256 "0f22d26c7b2903a04e5e96510e5b190eae3f1ca3f804a4ba4b4aa12c2df45fa0"
     end
   end
 
@@ -32,6 +32,7 @@ class Xerlint < Formula
   end
 
   test do
-    assert_match "xerlint", shell_output("#{bin}/xerlint --version")
+    assert_match version.to_s, shell_output("#{bin}/xerlint --version")
+    assert_match version.to_s, shell_output("#{bin}/xerconform --version")
   end
 end

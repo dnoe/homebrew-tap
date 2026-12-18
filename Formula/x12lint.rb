@@ -1,28 +1,28 @@
 class X12lint < Formula
   desc "ASC X12 linter, 856 HL hierarchy checker, redactor & MCP server"
   homepage "https://x12hook.dev"
-  version "0.3.2"
+  version "0.3.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/x12lint/releases/download/v0.3.2/x12lint_0.3.2_darwin_arm64.tar.gz"
-      sha256 "af56cbc7e5caa29033758df63280fde82384fe1cae25034ee2abcd83dbff3495"
+      url "https://github.com/dnoe/x12lint/releases/download/v0.3.6/x12lint_0.3.6_darwin_arm64.tar.gz"
+      sha256 "f812ac74bc86988001662375763572da355127debcd388143868be93c49f8d18"
     end
     on_intel do
-      url "https://github.com/dnoe/x12lint/releases/download/v0.3.2/x12lint_0.3.2_darwin_amd64.tar.gz"
-      sha256 "e0629d3119897970304837c0d386cd71393f54943015026870209cb7ae6eacda"
+      url "https://github.com/dnoe/x12lint/releases/download/v0.3.6/x12lint_0.3.6_darwin_amd64.tar.gz"
+      sha256 "ec43e42ed6d7c8471b28cea0a2fc0a47cf5c40fad15d09de6ef5ca59d9943ea0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/x12lint/releases/download/v0.3.2/x12lint_0.3.2_linux_arm64.tar.gz"
-      sha256 "3228bfc8c2af9296f23a9cc1a21cfee66ee6cd17e5e7133505830cd8c764af3c"
+      url "https://github.com/dnoe/x12lint/releases/download/v0.3.6/x12lint_0.3.6_linux_arm64.tar.gz"
+      sha256 "82d8a05a3b5289744e6dc0d085bc0e81fd1e7f8fa531fa40733df7c3748f452c"
     end
     on_intel do
-      url "https://github.com/dnoe/x12lint/releases/download/v0.3.2/x12lint_0.3.2_linux_amd64.tar.gz"
-      sha256 "d694b7921dfc04285c0153b5e737cde9055397895582b31efc8252a653b790b5"
+      url "https://github.com/dnoe/x12lint/releases/download/v0.3.6/x12lint_0.3.6_linux_amd64.tar.gz"
+      sha256 "f40170a62d6f11d263c50075b6b9ad59798e32dd4dcbaa30f37a3b564efac4cd"
     end
   end
 
@@ -32,6 +32,7 @@ class X12lint < Formula
   end
 
   test do
-    assert_match "x12lint", shell_output("#{bin}/x12lint --version")
+    assert_match version.to_s, shell_output("#{bin}/x12lint --version")
+    assert_match version.to_s, shell_output("#{bin}/x12conform --version")
   end
 end

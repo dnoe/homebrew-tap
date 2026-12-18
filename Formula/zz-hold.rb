@@ -33,5 +33,6 @@ class ZzHold < Formula
 
   test do
     assert_match "Usage of zfs-holdd", shell_output("#{bin}/zfs-holdd -h 2>&1", 2)
+    assert_match "Usage of zz-gatekeeper", shell_output("#{bin}/zz-gatekeeper -h 2>&1", 2)
   end
 end

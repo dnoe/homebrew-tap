@@ -31,6 +31,6 @@ class ZughookLink < Formula
   end
 
   test do
-    assert_match "zughook-link", shell_output("#{bin}/zughook-link --version")
+    assert_match version.to_s, shell_output("#{bin}/zughook-link --version")
   end
 end

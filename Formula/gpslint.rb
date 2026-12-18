@@ -1,28 +1,28 @@
 class Gpslint < Formula
   desc "Teltonika, Queclink, GT06 & CalAmp binary/ASCII decoder & MCP server"
   homepage "https://gpshook.dev"
-  version "0.3.2"
+  version "0.3.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/gpslint/releases/download/v0.3.2/gpslint_0.3.2_darwin_arm64.tar.gz"
-      sha256 "5a677125b36a794924493105c538934b9a209a1a9ceb08eed69ad60b2f796233"
+      url "https://github.com/dnoe/gpslint/releases/download/v0.3.4/gpslint_0.3.4_darwin_arm64.tar.gz"
+      sha256 "735530b9cb793593000fb0d7d59010c44b01ab6470605db092c56ef1c79c1018"
     end
     on_intel do
-      url "https://github.com/dnoe/gpslint/releases/download/v0.3.2/gpslint_0.3.2_darwin_amd64.tar.gz"
-      sha256 "de5aab11026ebef5af04f3fd1b1f627aae4865efd77baa67a4bba6922d18c461"
+      url "https://github.com/dnoe/gpslint/releases/download/v0.3.4/gpslint_0.3.4_darwin_amd64.tar.gz"
+      sha256 "ded874aaef59e46cdfce0b57355c7e5d62c7a4f2d53c88650c46e47c84145db8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/gpslint/releases/download/v0.3.2/gpslint_0.3.2_linux_arm64.tar.gz"
-      sha256 "bcbd4dab20532bb045d9296b033db4f4fcbd96e4c6f9d2701d251f1edf8b1c59"
+      url "https://github.com/dnoe/gpslint/releases/download/v0.3.4/gpslint_0.3.4_linux_arm64.tar.gz"
+      sha256 "7a0a4bf2fb68771afb8e87c949c1411573af2908d70117250491ef67ba39bfc0"
     end
     on_intel do
-      url "https://github.com/dnoe/gpslint/releases/download/v0.3.2/gpslint_0.3.2_linux_amd64.tar.gz"
-      sha256 "dcb5ef0332bd8f51fd3d05d97aa7419bb6247a3c441ced35b5ae879a76bd4a8e"
+      url "https://github.com/dnoe/gpslint/releases/download/v0.3.4/gpslint_0.3.4_linux_amd64.tar.gz"
+      sha256 "ffa59cbffdbf4106a880b53477bc8e840b2e1463c9fe995e3eba99b13d1d95eb"
     end
   end
 
@@ -32,6 +32,7 @@ class Gpslint < Formula
   end
 
   test do
-    assert_match "gpslint", shell_output("#{bin}/gpslint --version")
+    assert_match version.to_s, shell_output("#{bin}/gpslint --version")
+    assert_match version.to_s, shell_output("#{bin}/gpsconform --version")
   end
 end

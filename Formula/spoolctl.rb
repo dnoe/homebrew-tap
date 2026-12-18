@@ -31,6 +31,6 @@ class Spoolctl < Formula
   end
 
   test do
-    assert_match "spoolctl", shell_output("#{bin}/spoolctl --version")
+    assert_match version.to_s, shell_output("#{bin}/spoolctl --version")
   end
 end

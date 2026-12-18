@@ -1,28 +1,28 @@
 class Cargolint < Formula
   desc "IATA Cargo-IMP validator, AWB Mod-7 checker, redactor & MCP server"
   homepage "https://cargohook.dev"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/cargolint/releases/download/v0.1.8/cargolint_0.1.8_darwin_arm64.tar.gz"
-      sha256 "47341b7c5265df25d99cb477fd093eb494b9b5744ea65569c60ea8a1ce6b0fce"
+      url "https://github.com/dnoe/cargolint/releases/download/v0.1.9/cargolint_0.1.9_darwin_arm64.tar.gz"
+      sha256 "f88f09dffeda7fb2353bd23671972ee2863fb3e7082e11ee7f1f10cc9183901b"
     end
     on_intel do
-      url "https://github.com/dnoe/cargolint/releases/download/v0.1.8/cargolint_0.1.8_darwin_amd64.tar.gz"
-      sha256 "a50611abe7aa97a58f647827ca817bb8ad55d9c59e9e6cd31e5b92a116e07c73"
+      url "https://github.com/dnoe/cargolint/releases/download/v0.1.9/cargolint_0.1.9_darwin_amd64.tar.gz"
+      sha256 "0628fa6c3b78e17f2a802a9d7f6b590899536a0056b6e7d8e4fe09c93406e099"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/cargolint/releases/download/v0.1.8/cargolint_0.1.8_linux_arm64.tar.gz"
-      sha256 "17b9021ad25cdd776f0fbc2738a8f0514c22d40ff488df807a727ee0f2e2cb3c"
+      url "https://github.com/dnoe/cargolint/releases/download/v0.1.9/cargolint_0.1.9_linux_arm64.tar.gz"
+      sha256 "0524d042ee16e958bf06ae4a1d3530151b7d5b14334ae0f2c5806abc15d06509"
     end
     on_intel do
-      url "https://github.com/dnoe/cargolint/releases/download/v0.1.8/cargolint_0.1.8_linux_amd64.tar.gz"
-      sha256 "a411a26f66732f7b3f02ae906aad1d0fa4e1e48fe3d62b0315a62b2c99e72cb7"
+      url "https://github.com/dnoe/cargolint/releases/download/v0.1.9/cargolint_0.1.9_linux_amd64.tar.gz"
+      sha256 "b4db7d279d07a1b350331b0ad41154563f21168f8ba3b97d84aaa38865b80d88"
     end
   end
 
@@ -32,6 +32,7 @@ class Cargolint < Formula
   end
 
   test do
-    assert_match "cargolint", shell_output("#{bin}/cargolint --version")
+    assert_match version.to_s, shell_output("#{bin}/cargolint --version")
+    assert_match version.to_s, shell_output("#{bin}/cargoconform --version")
   end
 end

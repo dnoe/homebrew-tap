@@ -31,6 +31,6 @@ class As2send < Formula
   end
 
   test do
-    assert_match "as2send", shell_output("#{bin}/as2send --version")
+    assert_match version.to_s, shell_output("#{bin}/as2send --version")
   end
 end

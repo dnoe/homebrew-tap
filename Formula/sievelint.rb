@@ -31,6 +31,6 @@ class Sievelint < Formula
   end
 
   test do
-    assert_match "sievelint", shell_output("#{bin}/sievelint --version")
+    assert_match version.to_s, shell_output("#{bin}/sievelint --version")
   end
 end

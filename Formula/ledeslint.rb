@@ -1,28 +1,28 @@
 class Ledeslint < Formula
   desc "LEDES 1998B / 98BI V2 / XML 2.1 validator, UTBMS lookup & MCP server"
   homepage "https://ledeshook.dev"
-  version "0.1.2"
+  version "0.1.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.2/ledeslint_0.1.2_darwin_arm64.tar.gz"
-      sha256 "91d98469e08542350197f2be43dd6b4a9d842300315374efe90882d83a25fb1d"
+      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.6/ledeslint_0.1.6_darwin_arm64.tar.gz"
+      sha256 "0d0597db28cb1e12c43ffc4fae8d79ea5dcd6b335772e2f3e93ec558feca9b66"
     end
     on_intel do
-      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.2/ledeslint_0.1.2_darwin_amd64.tar.gz"
-      sha256 "cccd6324c93879682b334aadda4074ab99fdbfd66a7b9a8ae50b4d9b6559ba45"
+      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.6/ledeslint_0.1.6_darwin_amd64.tar.gz"
+      sha256 "343fe70d32e1495da6ca14cc18431f360f48a42dfbf1d8486740e8f86ae28fea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.2/ledeslint_0.1.2_linux_arm64.tar.gz"
-      sha256 "aed765c28d46b30a3732eff284b8c70fb03b30648c963ba90b5b5cba11de661d"
+      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.6/ledeslint_0.1.6_linux_arm64.tar.gz"
+      sha256 "4fa5e245df6b4eacf2d3db86558d710c5f0aa0dcd19c37976c719ae405dddb98"
     end
     on_intel do
-      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.2/ledeslint_0.1.2_linux_amd64.tar.gz"
-      sha256 "8c10b52449a73c8401f7df3c46a143523d2657342b7dad24110a9ae5861aff1b"
+      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.6/ledeslint_0.1.6_linux_amd64.tar.gz"
+      sha256 "48a9a17872b3803dc2a7c2336ccb9bb3dad14000e6a7026cca0aa9695be99f25"
     end
   end
 
@@ -32,6 +32,7 @@ class Ledeslint < Formula
   end
 
   test do
-    assert_match "ledeslint", shell_output("#{bin}/ledeslint --version")
+    assert_match version.to_s, shell_output("#{bin}/ledeslint --version")
+    assert_match version.to_s, shell_output("#{bin}/ledesconform --version")
   end
 end
