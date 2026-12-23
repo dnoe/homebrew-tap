@@ -1,28 +1,28 @@
 class Cargolint < Formula
   desc "IATA Cargo-IMP validator, AWB Mod-7 checker, redactor & MCP server"
   homepage "https://cargohook.dev"
-  version "0.1.9"
+  version "0.1.14"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/cargolint/releases/download/v0.1.9/cargolint_0.1.9_darwin_arm64.tar.gz"
-      sha256 "f88f09dffeda7fb2353bd23671972ee2863fb3e7082e11ee7f1f10cc9183901b"
+      url "https://github.com/dnoe/cargolint/releases/download/v0.1.14/cargolint_0.1.14_darwin_arm64.tar.gz"
+      sha256 "968aac2c09aa1dad0005b7b80cc477820357a05227d2e96408906c8401b96970"
     end
     on_intel do
-      url "https://github.com/dnoe/cargolint/releases/download/v0.1.9/cargolint_0.1.9_darwin_amd64.tar.gz"
-      sha256 "0628fa6c3b78e17f2a802a9d7f6b590899536a0056b6e7d8e4fe09c93406e099"
+      url "https://github.com/dnoe/cargolint/releases/download/v0.1.14/cargolint_0.1.14_darwin_amd64.tar.gz"
+      sha256 "7558e4709a26c80663eff72a09b7af69f1df76dc2e9f6d9d869018201977c6af"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/cargolint/releases/download/v0.1.9/cargolint_0.1.9_linux_arm64.tar.gz"
-      sha256 "0524d042ee16e958bf06ae4a1d3530151b7d5b14334ae0f2c5806abc15d06509"
+      url "https://github.com/dnoe/cargolint/releases/download/v0.1.14/cargolint_0.1.14_linux_arm64.tar.gz"
+      sha256 "064078cea3ed2a21336971bb39c3d2b1c7e755cbb48a5942bc63cf84bd7cef6e"
     end
     on_intel do
-      url "https://github.com/dnoe/cargolint/releases/download/v0.1.9/cargolint_0.1.9_linux_amd64.tar.gz"
-      sha256 "b4db7d279d07a1b350331b0ad41154563f21168f8ba3b97d84aaa38865b80d88"
+      url "https://github.com/dnoe/cargolint/releases/download/v0.1.14/cargolint_0.1.14_linux_amd64.tar.gz"
+      sha256 "413944d0b208f5d2bea442a49ec13a31d0dab0e557420bd99a8f40dc86a55327"
     end
   end
 
