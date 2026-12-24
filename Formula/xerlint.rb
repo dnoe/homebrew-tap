@@ -1,28 +1,28 @@
 class Xerlint < Formula
   desc "Primavera P6 .xer & MSPDI .xml validator, DCMA 14-point auditor, redactor & MCP server"
   homepage "https://xerhook.dev"
-  version "0.1.7"
+  version "0.1.8"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/xerlint/releases/download/v0.1.7/xerlint_0.1.7_darwin_arm64.tar.gz"
-      sha256 "b2df073114e0cc6b8f8a8b3995b39d2a9ef454dcfb8f37ab06b8a56e7aee63c1"
+      url "https://github.com/dnoe/xerlint/releases/download/v0.1.8/xerlint_0.1.8_darwin_arm64.tar.gz"
+      sha256 "343bb3223fd2ce8a0d6e1a7449b54f8204544f75823a08576fdb42e9c5426cbd"
     end
     on_intel do
-      url "https://github.com/dnoe/xerlint/releases/download/v0.1.7/xerlint_0.1.7_darwin_amd64.tar.gz"
-      sha256 "3dd1b9bbad4c5e4d1dcf95e10c68d3c7daed144b5b1b607eeef76af8f97d8c1e"
+      url "https://github.com/dnoe/xerlint/releases/download/v0.1.8/xerlint_0.1.8_darwin_amd64.tar.gz"
+      sha256 "6a7cae97e7dfa3c20fdfb5d8d950139fadfb784e4603dd0595ec06abba4fa1f6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/xerlint/releases/download/v0.1.7/xerlint_0.1.7_linux_arm64.tar.gz"
-      sha256 "6600c27f6158c1ed5bb8ed930bda91290d09143e860307f67eb901b1249f2a63"
+      url "https://github.com/dnoe/xerlint/releases/download/v0.1.8/xerlint_0.1.8_linux_arm64.tar.gz"
+      sha256 "6bc4b1e710d6c0ac4a815d02d20d52c06d05b75cbb5643087bc41aca09e1d69e"
     end
     on_intel do
-      url "https://github.com/dnoe/xerlint/releases/download/v0.1.7/xerlint_0.1.7_linux_amd64.tar.gz"
-      sha256 "b32ad3f1d6547eac0495ea03a35dec4385ccbd3a2110a97642265a69035bbff2"
+      url "https://github.com/dnoe/xerlint/releases/download/v0.1.8/xerlint_0.1.8_linux_amd64.tar.gz"
+      sha256 "6fa0c9ba7e972a01ddff705d352b4e51b90264a38f38d45cc2072ebf2e0a0b81"
     end
   end
 

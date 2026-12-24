@@ -1,28 +1,28 @@
 class Ledeslint < Formula
   desc "LEDES 1998B / 98BI V2 / XML 2.1 validator, UTBMS lookup & MCP server"
   homepage "https://ledeshook.dev"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.8/ledeslint_0.1.8_darwin_arm64.tar.gz"
-      sha256 "82bb062ebbb7d5eef7b2aadb5efccd2d6baeb7888a5f7fd8dfbc7e3f20307832"
+      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.9/ledeslint_0.1.9_darwin_arm64.tar.gz"
+      sha256 "841c4e585a653b0496fc3251b031e8179ac34d0aa45bf9d97741d3c5b1caf3fe"
     end
     on_intel do
-      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.8/ledeslint_0.1.8_darwin_amd64.tar.gz"
-      sha256 "ad46361eefbd462b917bc6c2fe7edd3ff2c98459fef8bf5334dd1a1d09f75bfc"
+      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.9/ledeslint_0.1.9_darwin_amd64.tar.gz"
+      sha256 "9fe545163a6e8b535b83884ac9ea360b643821475643bbd0021f086319a1176c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.8/ledeslint_0.1.8_linux_arm64.tar.gz"
-      sha256 "40bb0bd49950062b810eb5adee5cb400ae3b5382d007246e8cf1bdbda0331132"
+      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.9/ledeslint_0.1.9_linux_arm64.tar.gz"
+      sha256 "93e6bea5e80475c7a7655c44ab0324d4c96dbeb3d419b5ea37996f4c6e399e78"
     end
     on_intel do
-      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.8/ledeslint_0.1.8_linux_amd64.tar.gz"
-      sha256 "f918867d7804b6b3c1ddeab79a59cd3a0afa003bb63c192c5d1ef0292f3d4a12"
+      url "https://github.com/dnoe/ledeslint/releases/download/v0.1.9/ledeslint_0.1.9_linux_amd64.tar.gz"
+      sha256 "6bf0b60f48f5e1a1681819d88f38f6ef603cfd6aae645d8662e36111fe8a0f29"
     end
   end
 
