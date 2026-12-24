@@ -1,28 +1,28 @@
 class ZughookLink < Formula
   desc "ZUGFeRD / XRechnung EN 16931 offline linter, scrubber & Stripe CLI"
   homepage "https://zughook.dev"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/zughook-link/releases/download/v0.2.1/zughook-link_0.2.1_darwin_arm64.tar.gz"
-      sha256 "b1a980ad76791c825cf8a3b1d9691f741713bc13c9bbfeea496a761c88d1d07b"
+      url "https://github.com/dnoe/zughook-link/releases/download/v0.2.2/zughook-link_0.2.2_darwin_arm64.tar.gz"
+      sha256 "218bb6165f1687ea239013515539ca17a02837f68f0efa40fe5690a05558d9c3"
     end
     on_intel do
-      url "https://github.com/dnoe/zughook-link/releases/download/v0.2.1/zughook-link_0.2.1_darwin_amd64.tar.gz"
-      sha256 "1765dcb99c276864bd1807259c722b3627f481cb9618024900c414bf3202e7c8"
+      url "https://github.com/dnoe/zughook-link/releases/download/v0.2.2/zughook-link_0.2.2_darwin_amd64.tar.gz"
+      sha256 "da1d45c6a2cceb8ac4855b7f087ca38ed490e58f1a91d817104b6b77f520b653"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/zughook-link/releases/download/v0.2.1/zughook-link_0.2.1_linux_arm64.tar.gz"
-      sha256 "79f5c7b68e92c8bac879a53fdc99ddba31c8ba5cc3259a01f2d7723d6e66cffd"
+      url "https://github.com/dnoe/zughook-link/releases/download/v0.2.2/zughook-link_0.2.2_linux_arm64.tar.gz"
+      sha256 "23e375c788000976e630fd6607f84f9dd0eaa028ef2f56c874e38f0da103c1c4"
     end
     on_intel do
-      url "https://github.com/dnoe/zughook-link/releases/download/v0.2.1/zughook-link_0.2.1_linux_amd64.tar.gz"
-      sha256 "e524d6680e8da18bb164b7347e68cec483b2bd60a0d2c29df742e99fc2687373"
+      url "https://github.com/dnoe/zughook-link/releases/download/v0.2.2/zughook-link_0.2.2_linux_amd64.tar.gz"
+      sha256 "f0495262cfa8d04d0e9deed729aa63e7efc81280e3f69351d781bc3b6531d9e0"
     end
   end
 
