@@ -1,28 +1,28 @@
 class Gpslint < Formula
   desc "Teltonika, Queclink, GT06 & CalAmp binary/ASCII decoder & MCP server"
   homepage "https://gpshook.dev"
-  version "0.3.7"
+  version "0.3.8"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/gpslint/releases/download/v0.3.7/gpslint_0.3.7_darwin_arm64.tar.gz"
-      sha256 "c20ff9687bb97e5a39e0d5904bf4ecd8e92b61e27b9431bf48e139e3a394fece"
+      url "https://github.com/dnoe/gpslint/releases/download/v0.3.8/gpslint_0.3.8_darwin_arm64.tar.gz"
+      sha256 "4bd69d10e133771f2733674218168f39f1633d94b117853730846a84a80ce574"
     end
     on_intel do
-      url "https://github.com/dnoe/gpslint/releases/download/v0.3.7/gpslint_0.3.7_darwin_amd64.tar.gz"
-      sha256 "913476eaa019b570b0c0a88fc1e0ddee89aa7b1932047ca4e9d1b07919149cb3"
+      url "https://github.com/dnoe/gpslint/releases/download/v0.3.8/gpslint_0.3.8_darwin_amd64.tar.gz"
+      sha256 "2d1d9b972d279976e64d123c63d6d6bfec0a91905c3deafb722f8341b161bbb2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/gpslint/releases/download/v0.3.7/gpslint_0.3.7_linux_arm64.tar.gz"
-      sha256 "e8028daf27028f95218cef4e1b09feeae0c7d82a6796e0f23b042a6c8dcceaf8"
+      url "https://github.com/dnoe/gpslint/releases/download/v0.3.8/gpslint_0.3.8_linux_arm64.tar.gz"
+      sha256 "59534433991d0daf21d4b1f102431e63a36097766324a47246b35ea09d78c841"
     end
     on_intel do
-      url "https://github.com/dnoe/gpslint/releases/download/v0.3.7/gpslint_0.3.7_linux_amd64.tar.gz"
-      sha256 "ec5fe521c108a030bf5dda89f372989b363ae57b759cc4d898d40eb6ddafc3ee"
+      url "https://github.com/dnoe/gpslint/releases/download/v0.3.8/gpslint_0.3.8_linux_amd64.tar.gz"
+      sha256 "eb0dd3cdfb8000b7f7d77a77e056f1ddd6908cc59729db6ccb36181ad33ddc72"
     end
   end
 
