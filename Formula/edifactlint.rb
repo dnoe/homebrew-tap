@@ -1,28 +1,28 @@
 class Edifactlint < Formula
   desc "UN/EDIFACT ISO 9735 & EANCOM validator, tree renderer, redactor & MCP server"
   homepage "https://edifacthook.dev"
-  version "0.2.4"
+  version "0.2.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/edifactlint/releases/download/v0.2.4/edifactlint_0.2.4_darwin_arm64.tar.gz"
-      sha256 "84ca3e9bb9045752f77660a6e07108d8cc578368ab3fa356e69c3a0467add22d"
+      url "https://github.com/dnoe/edifactlint/releases/download/v0.2.5/edifactlint_0.2.5_darwin_arm64.tar.gz"
+      sha256 "8342475b791753914846926ad4f13fbfba5511f40014584ccb7939b0c60e7722"
     end
     on_intel do
-      url "https://github.com/dnoe/edifactlint/releases/download/v0.2.4/edifactlint_0.2.4_darwin_amd64.tar.gz"
-      sha256 "0c0e3e3b8bbb2475a3fb25323b4353d8593af1e4f2b648221e0b1510b6d47142"
+      url "https://github.com/dnoe/edifactlint/releases/download/v0.2.5/edifactlint_0.2.5_darwin_amd64.tar.gz"
+      sha256 "27a5671fb5de5c916b4de51e841b3dfe46b59d7a16994f0fdc05ac2aabfc6ed3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/edifactlint/releases/download/v0.2.4/edifactlint_0.2.4_linux_arm64.tar.gz"
-      sha256 "51eaa8d14ba1a2f5205958993377c80abcdf44d887cc1b368ea46ce200e91c31"
+      url "https://github.com/dnoe/edifactlint/releases/download/v0.2.5/edifactlint_0.2.5_linux_arm64.tar.gz"
+      sha256 "8de9ceaa02f75e11c6f79e8b1022286d571c933359303005b95cef0f82db6c8b"
     end
     on_intel do
-      url "https://github.com/dnoe/edifactlint/releases/download/v0.2.4/edifactlint_0.2.4_linux_amd64.tar.gz"
-      sha256 "0880cbc01358fae63c91ddecf586e53519fc4c6dc85ad7bf088e8d70a3dd89be"
+      url "https://github.com/dnoe/edifactlint/releases/download/v0.2.5/edifactlint_0.2.5_linux_amd64.tar.gz"
+      sha256 "cff9bdd8e20a6472b5900bfe5ee273009df29add0b6e27e4368814877660dd79"
     end
   end
 
