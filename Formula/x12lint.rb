@@ -1,28 +1,28 @@
 class X12lint < Formula
   desc "ASC X12 linter, 856 HL hierarchy checker, redactor & MCP server"
   homepage "https://x12hook.dev"
-  version "0.3.12"
+  version "0.3.13"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/x12lint/releases/download/v0.3.12/x12lint_0.3.12_darwin_arm64.tar.gz"
-      sha256 "b846672fac066c8499cc296dbc1091f36641baaaa45a45c1fee70994472705ea"
+      url "https://github.com/dnoe/x12lint/releases/download/v0.3.13/x12lint_0.3.13_darwin_arm64.tar.gz"
+      sha256 "6b884fff619f34acc273c11b948ec8b7dc4e4ce41dee5af136b4bffc9b337afd"
     end
     on_intel do
-      url "https://github.com/dnoe/x12lint/releases/download/v0.3.12/x12lint_0.3.12_darwin_amd64.tar.gz"
-      sha256 "c579279ce56dd8fe9df4a3614983bded322aa76c433c94064766b68032819d78"
+      url "https://github.com/dnoe/x12lint/releases/download/v0.3.13/x12lint_0.3.13_darwin_amd64.tar.gz"
+      sha256 "e01b21e40bdb26961f2e783eba11f47116e9c2f2286387b01968afb25a0976e4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/x12lint/releases/download/v0.3.12/x12lint_0.3.12_linux_arm64.tar.gz"
-      sha256 "b979f0d4105a5cd827ceb31e4ad1e6974ad3e682dc66bffa4c6cc4e2963eb741"
+      url "https://github.com/dnoe/x12lint/releases/download/v0.3.13/x12lint_0.3.13_linux_arm64.tar.gz"
+      sha256 "464ace18136c76ae0cdce885ca40ad0bf9fa583d3232c4cfd9f7af03cc6cc9d9"
     end
     on_intel do
-      url "https://github.com/dnoe/x12lint/releases/download/v0.3.12/x12lint_0.3.12_linux_amd64.tar.gz"
-      sha256 "00078ec33f8cf6d85ca1c76d024eb7e5305cc7fbfc8a3f521324545947c1ef34"
+      url "https://github.com/dnoe/x12lint/releases/download/v0.3.13/x12lint_0.3.13_linux_amd64.tar.gz"
+      sha256 "c22adf5f3cb7db650f2d52ed4fc5c444cb00b7a021268f97ba01e8a79d73c651"
     end
   end
 
