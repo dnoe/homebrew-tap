@@ -1,28 +1,28 @@
 class R88lint < Formula
   desc "BAI2 Record 88, MT940 Field 86, camt.053, NACHA & pain.001 treasury CLI"
   homepage "https://record88.dev"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/r88lint/releases/download/v0.1.2/r88lint_v0.1.2_darwin_arm64.tar.gz"
-      sha256 "a5f40f40341754021c4a59f4666a625dae45bc5ee0a9e4c7bc9737c744c522a0"
+      url "https://github.com/dnoe/r88lint/releases/download/v0.1.3/r88lint_v0.1.3_darwin_arm64.tar.gz"
+      sha256 "4044929017c1745530374573ac1afc4b87971a221eef59c89769cb266baba6c2"
     end
     on_intel do
-      url "https://github.com/dnoe/r88lint/releases/download/v0.1.2/r88lint_v0.1.2_darwin_amd64.tar.gz"
-      sha256 "c061e451d2a8fa0a1b90af374be57693d8f89b1c9711968b33d132f84450fc32"
+      url "https://github.com/dnoe/r88lint/releases/download/v0.1.3/r88lint_v0.1.3_darwin_amd64.tar.gz"
+      sha256 "ad46a6b467ded0d4969f276874e64f9d5bf3b5287be4843ab5ad89a97a41a56d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/r88lint/releases/download/v0.1.2/r88lint_v0.1.2_linux_arm64.tar.gz"
-      sha256 "823d64af463d42a922d6d1c1e002e9c9e38071329ef75807bab74cd17513cb73"
+      url "https://github.com/dnoe/r88lint/releases/download/v0.1.3/r88lint_v0.1.3_linux_arm64.tar.gz"
+      sha256 "6721fee0c544e4a97f13c4d2406750d89ab9b4ff8c51b72b15ed8951b0e06c53"
     end
     on_intel do
-      url "https://github.com/dnoe/r88lint/releases/download/v0.1.2/r88lint_v0.1.2_linux_amd64.tar.gz"
-      sha256 "1c3454dbb31adaa419ff24e10d5c34c9971377c9b8ffbeee5873926007edc1b8"
+      url "https://github.com/dnoe/r88lint/releases/download/v0.1.3/r88lint_v0.1.3_linux_amd64.tar.gz"
+      sha256 "7c205367dfca7407b9219ba9cc81298113705b9402d2c53bd31615e67d9ca5ad"
     end
   end
 
