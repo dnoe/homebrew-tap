@@ -1,28 +1,28 @@
 class As2send < Formula
   desc "Zero-dependency RFC 4130 AS2 client, MDN verifier & conformance CLI"
   homepage "https://as2hook.dev"
-  version "0.1.3"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/as2send/releases/download/v0.1.3/as2send_0.1.3_darwin_arm64.tar.gz"
-      sha256 "2bdc2a7f7233d55ac9be3c9eed937f718d2895fb2bc4dc9ceeb68fbec2bc9598"
+      url "https://github.com/dnoe/as2send/releases/download/v0.2.0/as2send_0.2.0_darwin_arm64.tar.gz"
+      sha256 "b82054d37ae251d7b6c8a419928f663cd79802e5a7dd1d710486cd51120e61f7"
     end
     on_intel do
-      url "https://github.com/dnoe/as2send/releases/download/v0.1.3/as2send_0.1.3_darwin_amd64.tar.gz"
-      sha256 "413f3061e00600e90439c82672ed4361791358d9d8c33c4afe72ee620229a8f9"
+      url "https://github.com/dnoe/as2send/releases/download/v0.2.0/as2send_0.2.0_darwin_amd64.tar.gz"
+      sha256 "f6191ac9c2562147d260d7a2015868b365102430b8908340a2e0691584d907ac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/as2send/releases/download/v0.1.3/as2send_0.1.3_linux_arm64.tar.gz"
-      sha256 "c7a9afca09bc73a1a49fea445d66325f7480addc3ad739117dd95308f646da1a"
+      url "https://github.com/dnoe/as2send/releases/download/v0.2.0/as2send_0.2.0_linux_arm64.tar.gz"
+      sha256 "bd17a04adb3bec54b81152a688e5bd8c6e9c3b4eb7c858aa8d9ba24e9d5b64ce"
     end
     on_intel do
-      url "https://github.com/dnoe/as2send/releases/download/v0.1.3/as2send_0.1.3_linux_amd64.tar.gz"
-      sha256 "d6edff92d82ec85e6d63c42faf28169bf626dbec3937fa01dfb35eaac62b5341"
+      url "https://github.com/dnoe/as2send/releases/download/v0.2.0/as2send_0.2.0_linux_amd64.tar.gz"
+      sha256 "8900046b50f4be72302bd5195c4cb4047dbc2dd7a47f635c5c7a44500a621f3c"
     end
   end
 
