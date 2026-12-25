@@ -1,28 +1,28 @@
 class Joinlint < Formula
   desc "Offline barrier spec linter, timeline simulator & MCP server for JoinHook"
   homepage "https://joinhook.dev"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/joinlint/releases/download/v0.1.1/joinlint_0.1.1_darwin_arm64.tar.gz"
-      sha256 "6f3d7b5dbceeab7df41f9241f8778b639de99e45e29b7b6cf9e3f052c318cb0a"
+      url "https://github.com/dnoe/joinlint/releases/download/v0.1.2/joinlint_0.1.2_darwin_arm64.tar.gz"
+      sha256 "70e3b584a1a85353827bb6a31791f069ce3fafd7d7f704f51f60b2e015ae9614"
     end
     on_intel do
-      url "https://github.com/dnoe/joinlint/releases/download/v0.1.1/joinlint_0.1.1_darwin_amd64.tar.gz"
-      sha256 "0b3f70d33f0b6474dbe3e10cbf653574f4c5e314b4b67356240a50145e712548"
+      url "https://github.com/dnoe/joinlint/releases/download/v0.1.2/joinlint_0.1.2_darwin_amd64.tar.gz"
+      sha256 "739ba491b625a832da4e76416c93c1186aaeffffa7886adcf92b0e556fface20"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/joinlint/releases/download/v0.1.1/joinlint_0.1.1_linux_arm64.tar.gz"
-      sha256 "8409dbad1d8bf91b6d36be3d434c047d0fb3f2a75c39417fe23caa26f6c9f86d"
+      url "https://github.com/dnoe/joinlint/releases/download/v0.1.2/joinlint_0.1.2_linux_arm64.tar.gz"
+      sha256 "a361e33c5f29581bb9a08604c18809566e1d61d0d80b41370b4ab0f7010a84e0"
     end
     on_intel do
-      url "https://github.com/dnoe/joinlint/releases/download/v0.1.1/joinlint_0.1.1_linux_amd64.tar.gz"
-      sha256 "507798e13bf96789215ca7ee3fc1ac783dc9aa29a95c2c7d0658ee37f7469e33"
+      url "https://github.com/dnoe/joinlint/releases/download/v0.1.2/joinlint_0.1.2_linux_amd64.tar.gz"
+      sha256 "cca6685dcc56b75af55037c1c2355901af40a0e0f89b5a78084626363167830c"
     end
   end
 
