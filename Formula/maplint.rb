@@ -1,28 +1,28 @@
 class Maplint < Formula
   desc "Offline mapping spec linter, exact-decimal evaluator & MCP server for MapHook"
   homepage "https://maphook.dev"
-  version "0.1.7"
+  version "0.1.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/maplint/releases/download/v0.1.7/maplint_0.1.7_darwin_arm64.tar.gz"
-      sha256 "a330bf1efd7f70abbf097c7cf42a26b23e84acb48a5fbc9fd70b7aac53d4d2aa"
+      url "https://github.com/dnoe/maplint/releases/download/v0.1.9/maplint_0.1.9_darwin_arm64.tar.gz"
+      sha256 "3b24d91fc45ded9136f2db61d225dd57e38239625777df9f6f6073f7ba7b2bf9"
     end
     on_intel do
-      url "https://github.com/dnoe/maplint/releases/download/v0.1.7/maplint_0.1.7_darwin_amd64.tar.gz"
-      sha256 "5adbafb945e0b3c94b06137f235aa2b2ce3ac1e4eb1bfe2606ccf61570e63b6b"
+      url "https://github.com/dnoe/maplint/releases/download/v0.1.9/maplint_0.1.9_darwin_amd64.tar.gz"
+      sha256 "ebed27158c4845a8233894f1a646ac59cb0ab7a2e19badb67c1c679b0f3b7afc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/maplint/releases/download/v0.1.7/maplint_0.1.7_linux_arm64.tar.gz"
-      sha256 "d4c71216712ab8c4d5ae6162674bdff1e9102bc1350d43d249a6b5b79a5d5c45"
+      url "https://github.com/dnoe/maplint/releases/download/v0.1.9/maplint_0.1.9_linux_arm64.tar.gz"
+      sha256 "5c6487df9855b04bf1307b754e2c294ee21c523fd193276a537fa3d907c95639"
     end
     on_intel do
-      url "https://github.com/dnoe/maplint/releases/download/v0.1.7/maplint_0.1.7_linux_amd64.tar.gz"
-      sha256 "45193384a7102b460752711380277c6185e36546ea4f3b96b415110923f08c42"
+      url "https://github.com/dnoe/maplint/releases/download/v0.1.9/maplint_0.1.9_linux_amd64.tar.gz"
+      sha256 "ceae16baed15c168b23500e887048ccaba61f054f2b38922766595b0cabb333e"
     end
   end
 
