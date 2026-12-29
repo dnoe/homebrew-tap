@@ -1,28 +1,28 @@
 class Cxmllint < Formula
   desc "cXML 1.2 & SAP OCI 4.0/5.0 validator, math checker, buyer sim & MCP server"
   homepage "https://cxmlhook.dev"
-  version "0.1.16"
+  version "0.1.17"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/cxmllint/releases/download/v0.1.16/cxmllint_0.1.16_darwin_arm64.tar.gz"
-      sha256 "134d75bdd2605b1ab206794af90c6de3226de0da738d91710e5f2e1c410a7cfa"
+      url "https://github.com/dnoe/cxmllint/releases/download/v0.1.17/cxmllint_0.1.17_darwin_arm64.tar.gz"
+      sha256 "996625e13f7f71a5bfac6d9693e44d1f6c424eccfc5f4aa8b8d3b78f36050e49"
     end
     on_intel do
-      url "https://github.com/dnoe/cxmllint/releases/download/v0.1.16/cxmllint_0.1.16_darwin_amd64.tar.gz"
-      sha256 "0c72221d0fa1b9071793639ea3f8b04d9661dd8626d934bac5380fe8bfccd73d"
+      url "https://github.com/dnoe/cxmllint/releases/download/v0.1.17/cxmllint_0.1.17_darwin_amd64.tar.gz"
+      sha256 "66f2024245867ebf9555e5316828fd595041ff9bff41e341d861053f8e19766f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/cxmllint/releases/download/v0.1.16/cxmllint_0.1.16_linux_arm64.tar.gz"
-      sha256 "15a473988119ab7333c72ff6c9d8b75755cd621713e07f276bab7ce740fc5364"
+      url "https://github.com/dnoe/cxmllint/releases/download/v0.1.17/cxmllint_0.1.17_linux_arm64.tar.gz"
+      sha256 "5a563fea05cdae0317d46ba88a9437675867901806db3928687da2485c95293a"
     end
     on_intel do
-      url "https://github.com/dnoe/cxmllint/releases/download/v0.1.16/cxmllint_0.1.16_linux_amd64.tar.gz"
-      sha256 "a09620583164db1e62726a3e2e12f81758dd92426c0d6da0df9483936a6e0b33"
+      url "https://github.com/dnoe/cxmllint/releases/download/v0.1.17/cxmllint_0.1.17_linux_amd64.tar.gz"
+      sha256 "85f872b24262a9e45005f97a941e97be2c20ec1eb532d0d3de51e6d6885ba24a"
     end
   end
 
