@@ -1,28 +1,28 @@
 class Sievelint < Formula
   desc "Offline webhook filter AST linter, exact-decimal evaluator & MCP server for SieveHook"
   homepage "https://sievehook.dev"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/dnoe/sievelint/releases/download/v0.2.1/sievelint_0.2.1_darwin_arm64.tar.gz"
-      sha256 "01dd257d1c7ba030a8922f24cc9dbec948ab1ede20ac119fc99242b0fa4cbea3"
+      url "https://github.com/dnoe/sievelint/releases/download/v0.2.2/sievelint_0.2.2_darwin_arm64.tar.gz"
+      sha256 "76e9cbb673dedbe84e05631e9603205e8a8f449e28c42e2739e65aa5cfd08e6d"
     end
     on_intel do
-      url "https://github.com/dnoe/sievelint/releases/download/v0.2.1/sievelint_0.2.1_darwin_amd64.tar.gz"
-      sha256 "192baa94edfcbd46e3c3a8796ecf64df665533262523fb7fcc3addef2aaa48a7"
+      url "https://github.com/dnoe/sievelint/releases/download/v0.2.2/sievelint_0.2.2_darwin_amd64.tar.gz"
+      sha256 "29c93c5eb8fa392b3b29066460053e37fcde14d18bd4031009365d6467b45c7b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dnoe/sievelint/releases/download/v0.2.1/sievelint_0.2.1_linux_arm64.tar.gz"
-      sha256 "1d3806bc3cb7824ba6579c4196f5615ecaf2985072e2c88628c5d94198e0e7c0"
+      url "https://github.com/dnoe/sievelint/releases/download/v0.2.2/sievelint_0.2.2_linux_arm64.tar.gz"
+      sha256 "583842b0bd4d7643a3b242a4f6fb18c9990ec0043bff8c5d984f6808244ed7cd"
     end
     on_intel do
-      url "https://github.com/dnoe/sievelint/releases/download/v0.2.1/sievelint_0.2.1_linux_amd64.tar.gz"
-      sha256 "db4fb54443c346e2482c8c62d9a5b3f60539090190b002bf7256d79a510de5f9"
+      url "https://github.com/dnoe/sievelint/releases/download/v0.2.2/sievelint_0.2.2_linux_amd64.tar.gz"
+      sha256 "c7070a52013e83ddba7af8fafee51656aef407f03bdc93e58ccefe76d49b9aab"
     end
   end
 
